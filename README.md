@@ -12,6 +12,14 @@ Patryk Jake D. Parreno----Student A-----https://github.com/Partyk2
 
 Kyvein Andrei T. Perlado--Student B-----https://github.com/Kyvein
 
+## Meeting Schedule   
+**DAY**   **Meeting Time**
+
+Monday  -   20 Minutes
+Tuesday  -   15 Minutes
+Wednesday  -   20 Minutes
+Thursday  -   20 Minutes
+
 ## Contact
 Ask us questions through the Issues tab.
 
