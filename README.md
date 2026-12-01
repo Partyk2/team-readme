@@ -2,6 +2,8 @@
 ## About
 This repository is for our branching and merge conflict activity.
 
+We are in ComSci 3, 9-Cesium, with Sir Kyle M. Enorio.
+
 ## Members
 Name----------------------Role----------GitHub Username
 
