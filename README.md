@@ -4,6 +4,7 @@ This repository is for our branching and merge conflict activity.
 
 We are in ComSci 3, 9-Cesium, with Sir Kyle M. Enorio.
 
+We are Patryk Parreno and Kyvein Perlado, both of us are in Grade 9 and are in Computer Science 3.
 ## Members
 Name----------------------Role----------GitHub Username
 
