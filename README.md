@@ -2,6 +2,7 @@
 ## About
 This repository is for our branching and merge conflict activity.
 
+We are Patryk Parreno and Kyvein Perlado, both of us are in Grade 9 and are in Computer Science 3.
 ## Members
 Name----------------------Role----------GitHub Username
 
