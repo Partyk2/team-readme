@@ -1,11 +1,18 @@
 # M.I.L.K
 
-[About] (#About)
-[Members] (#Members)
-[Tools] (#Tools)
-[Meeting Schedule] (#Meeting Schedule)
-[Contact] (#Contact)
-[Learning Goals] (#Learning Goals)
+#Table Of Contents
+[About](#about)
+
+
+[Members](#members)
+
+[Tools](#Tools)
+
+[Meeting Schedule](#Meeting Schedule)
+
+[Contact](#Contact)
+
+[Learning Goals](#Learning Goals)
 
 ## About
 This repository is for our branching and merge conflict activity.
