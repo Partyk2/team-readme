@@ -1,18 +1,18 @@
 # M.I.L.K
 
 #Table Of Contents
-[About](#about)
 
+[About](#About)
 
-[Members](#members)
+[Members](#Members)
 
 [Tools](#Tools)
 
-[Meeting Schedule](#Meeting Schedule)
+[Meeting Schedule](#Meeting-Schedule)
 
 [Contact](#Contact)
 
-[Learning Goals](#Learning Goals)
+[Learning Goals](#Learning-Goals)
 
 ## About
 This repository is for our branching and merge conflict activity.
@@ -37,8 +37,12 @@ Kyvein Andrei T. Perlado--Student B-----https://github.com/Kyvein
 **DAY**   **Meeting Time**
 
 Monday  -   20 Minutes
+
+
 Tuesday  -   15 Minutes
+
 Wednesday  -   20 Minutes
+
 Thursday  -   20 Minutes
 
 ## Contact
