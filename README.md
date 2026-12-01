@@ -12,6 +12,13 @@ Patryk Jake D. Parreno----Student A-----https://github.com/Partyk2
 
 Kyvein Andrei T. Perlado--Student B-----https://github.com/Kyvein
 
+## Tools
+- VS CODE
+  
+- GITHUB
+
+- MESSENGER
+
 ## Contact
 Ask us questions through the Issues tab.
 
